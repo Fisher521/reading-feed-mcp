@@ -1,0 +1,42 @@
+{
+  "name": "reading-feed-mcp",
+  "version": "0.1.0",
+  "description": "Vendor-neutral MCP server: search your reading queue across Burn/Readwise/Karakeep/RSS/markdown from Claude Code or any MCP client.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "bin": {
+    "reading-feed-mcp": "src/index.mjs"
+  },
+  "scripts": {
+    "start": "node src/index.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "reading",
+    "bookmarks",
+    "claude",
+    "claude-code",
+    "anthropic",
+    "readwise",
+    "karakeep",
+    "burn",
+    "rss",
+    "read-later",
+    "knowledge-management",
+    "ai-tools"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Fisher521/reading-feed-mcp.git"
+  },
+  "homepage": "https://github.com/Fisher521/reading-feed-mcp",
+  "license": "MIT",
+  "author": "hawking520 <hawking520@gmail.com> (https://x.com/hawking520)",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  }
+}
